@@ -10,3 +10,4 @@ Reach the power goal before your enemy to win a round.
 
 * [Commands](Commands)
 * [Examples](Examples)
+* [Subreddit](https://www.reddit.com/r/idle_royale/)
